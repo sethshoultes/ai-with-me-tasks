@@ -1,0 +1,9 @@
+.claude/worktrees/
+vendor/
+node_modules/
+composer.lock
+.phpunit.result.cache
+__pycache__/
+.release-check/
+.claude/
+.wp-env.override.json
