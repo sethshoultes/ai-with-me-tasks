@@ -5,7 +5,7 @@ Requires at least: 6.9
 Tested up to: 7.2
 Requires PHP: 8.1
 Requires Plugins: ai-with-me
-Stable tag: 0.1.0
+Stable tag: 0.1.1
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -32,6 +32,10 @@ Your apps can add, list, change, check off and delete tasks.
 * AI With Me's hosted service has reminders. They aren't on WordPress yet.
 
 == Changelog ==
+
+= 0.1.1 =
+* The plugin names its author, Seth Shoultes, so WordPress's Plugins screen shows who made it.
+* The readme says how an app gets Tasks on WordPress, and that deleting a task needs you to agree first: your AI app is told to ask.
 
 = 0.1.0 =
 * First version. Add, list, change, check off and delete tasks from your AI apps.
